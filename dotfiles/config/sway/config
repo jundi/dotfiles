@@ -259,8 +259,8 @@ bindsym $mod+Shift+o exec swayidle -w timeout 1 'swaymsg "output * dpms off"' re
 bindsym $mod+c exec sh ~/.opt/scripts/showclipboard.sh
 bindsym $mod+Shift+c exec wl-paste -p | wl-copy
 bindsym XF86Sleep exec swaylock -c 151530
-bindsym XF86MonBrightnessDown exec brightnessctl s 10%-
-bindsym XF86MonBrightnessUp exec brightnessctl s +10%
+bindsym XF86MonBrightnessDown exec brightnessctl s 5%-
+bindsym XF86MonBrightnessUp exec brightnessctl s +5%
 bindsym XF86AudioRaiseVolume exec pulsemixer --change-volume +10
 bindsym XF86AudioLowerVolume exec pulsemixer --change-volume -10
 bindsym XF86AudioMute exec pulsemixer --toggle-mute
