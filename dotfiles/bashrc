@@ -1,5 +1,13 @@
 #!/bin/bash
 
+# Source global bashrc. Required for autocomplete to work in non-login shells
+# in ubuntu/alma
+if [[ -r /etc/bashrc ]]; then
+    source /etc/bashrc
+elif [[ -r /etc/bash.bashrc ]]; then
+    source /etc/bash.bashrc
+fi
+
 # Command prompt colors
 str2int(){
  echo $1 | sha1sum | sed 's/[^0-9]*//g' | cut -c1-6 | xargs -I{} expr {} % $2 + 1
