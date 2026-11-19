@@ -41,3 +41,10 @@ Install lscolors
 ```
 wget https://raw.githubusercontent.com/trapd00r/LS_COLORS/master/LS_COLORS -O ~/.dircolors
 ```
+Install Nerd font
+```
+wget https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hack.zip
+mkdir -p ~/.local/share/fonts/HackNerdFont
+unzip Hack.zip -d ~/.local/share/fonts/HackNerdFont
+fc-cache -fv
+```
