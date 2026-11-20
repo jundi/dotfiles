@@ -1,5 +1,5 @@
 [global]
-font = DejaVu Sans 10
+font = DejaVu Sans 12
 
 format = "%a: %s %b"
 sort = yes
@@ -48,4 +48,18 @@ timeout = 10
 [urgency_critical]
 background = "#DC2626"   # strong red
 foreground = "#FFFFFF"
+timeout = 0
+
+[Rocket.Chat]
+appname = "Rocket.Chat"
+background = "#7C3AED"   # purple
+foreground = "#F5F3FF"
+frame_color = "#C4B5FD"
+timeout = 0
+
+[Firefox]
+appname = "Firefox"
+background = "#0F766E"   # teal
+foreground = "#F0FDFA"
+frame_color = "#5EEAD4"
 timeout = 0
