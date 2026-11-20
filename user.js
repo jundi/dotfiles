@@ -31,3 +31,4 @@ user_pref("browser.urlbar.suggest.topsites", false);
 user_pref("browser.urlbar.shortcuts.tabs", false);
 user_pref("privacy.globalprivacycontrol.enabled", true);
 user_pref("signon.firefoxRelay.feature", "disabled");
+user_pref("browser.taskbarTabs.enabled", true);
