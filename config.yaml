@@ -149,6 +149,13 @@ dotfiles:
   f_nvim.desktop:
     src: local/share/applications/nvim.desktop
     dst: ~/.local/share/applications/nvim.desktop
+  f_outlook:
+    src: opt/bin/outlook
+    dst: ~/.opt/bin/outlook
+    chmod: '755'
+  f_outlook-webapp.desktop:
+    src: local/share/applications/outlook-webapp.desktop
+    dst: ~/.local/share/applications/outlook-webapp.desktop
 actions:
   vue.vim: ln -s ~/.config/nvim/ftplugin/javascript.vim ~/.config/nvim/ftplugin/vue.vim
   vim-plug-install: curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs
@@ -206,3 +213,5 @@ profiles:
     - f_dunstrc
     - f_ignore
     - f_nvim.desktop
+    - f_outlook
+    - f_outlook-webapp.desktop

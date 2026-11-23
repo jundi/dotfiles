@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+ID="eac417d5-7c3c-4d92-afd3-27bd8a729253"
+APP_ID="firefox.webapp-$ID"
+URL="https://outlook.cloud.microsoft/calendar/view/month"
+
+if swaymsg -t get_tree | jq -e \
+    --arg app_id "$APP_ID" \
+    '.. | objects | select(.app_id? == $app_id)' \
+    >/dev/null
+then
+    # Already running: focus existing window
+    swaymsg "[app_id=\"$APP_ID\"] focus"
+else
+    # Not running: start it
+    firefox -taskbar-tab "$ID" -new-window "$URL"
+fi

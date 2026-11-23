@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Outlook
+Comment=Outlook Web App
+Exec=/home/hmikkola/.opt/bin/outlook
+Icon=/home/hmikkola/.config/mozilla/firefox/nuboxxrd.default-release/taskbartabs/icons/eac417d5-7c3c-4d92-afd3-27bd8a729253.png
+Terminal=false
+Categories=Network;Email;Office;
+StartupNotify=true
+StartupWMClass=firefox.webapp-eac417d5-7c3c-4d92-afd3-27bd8a729253
