@@ -25,6 +25,7 @@
 	df = diff
 	dc = diff --cached
 	tn = tag -n9
+	unstage = restore --staged
 	# same as "show-branch develop HEAD" but shows the actual name of the
 	# current branch in the output, instead of "HEAD"
 	ddev = "!git show-branch develop $(git branch --show-current)"
