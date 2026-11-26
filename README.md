@@ -10,7 +10,7 @@ https://github.com/fosskers/aura
 Install requirements
 ```
 aura -A dotdrop sway-audio-idle-inhibit-git wdisplays grimshot terminus-font-ttf pasystray-wayland
-pacman -S alacritty sway waybar ttf-font-awesome ttf-roboto rofi-pass wl-clipboard dunst jq pulsemixer wtype inetutils bash-completion libnotify network-manager-applet gammastep swaylock swayidle xorg-xwayland swaybg
+pacman -S alacritty sway waybar ttf-font-awesome ttf-roboto rofi-pass wl-clipboard dunst jq pulsemixer wtype inetutils bash-completion libnotify network-manager-applet gammastep swaylock swayidle xorg-xwayland swaybg ttf-hack-nerd
 pipx install black-macchiato
 ```
 
