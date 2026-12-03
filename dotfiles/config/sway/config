@@ -109,22 +109,12 @@ bindsym Shift+aring exec wtype "|"
     bindsym $mod+$down focus down
     bindsym $mod+$up focus up
     bindsym $mod+$right focus right
-    # Or use $mod+[up|down|left|right]
-    bindsym $mod+Left focus left
-    bindsym $mod+Down focus down
-    bindsym $mod+Up focus up
-    bindsym $mod+Right focus right
 
     # Move the focused window with the same, but add Shift
     bindsym $mod+Shift+$left move left
     bindsym $mod+Shift+$down move down
     bindsym $mod+Shift+$up move up
     bindsym $mod+Shift+$right move right
-    # Ditto, with arrow keys
-    bindsym $mod+Shift+Left move left
-    bindsym $mod+Shift+Down move down
-    bindsym $mod+Shift+Up move up
-    bindsym $mod+Shift+Right move right
 #
 # Workspaces:
 #
@@ -302,3 +292,21 @@ exec_always hdmi_sound_toggle.sh
 
 include /etc/sway/config.d/*
 include ~/.config/sway/config.d/*
+
+# Mouse cursor
+bindsym $mod+Left  seat - cursor move -10 0
+bindsym $mod+Down  seat - cursor move 0 10
+bindsym $mod+Up    seat - cursor move 0 -10
+bindsym $mod+Right seat - cursor move 10 0
+bindsym $mod+Shift+Left  seat - cursor move -50 0
+bindsym $mod+Shift+Down  seat - cursor move 0 50
+bindsym $mod+Shift+Up    seat - cursor move 0 -50
+bindsym $mod+Shift+Right seat - cursor move 50 0
+
+# Left click
+bindsym --no-repeat Scroll_Lock seat - cursor press button1
+bindsym --release --no-repeat Scroll_Lock seat - cursor release button1
+
+# Right click
+bindsym --no-repeat Pause seat - cursor press button3
+bindsym --release --no-repeat Pause seat - cursor release button3 mode "mouse"
